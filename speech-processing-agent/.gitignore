@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.pdf
+*.mp3
+*.faiss
+*.pkl
+speech-processing-agent/.env
